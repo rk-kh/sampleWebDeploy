@@ -16,7 +16,7 @@ const DeliverySection = () => {
                 Our customer's satisfaction is our first priority. By considering 
                 their convenience and comfort, we established our free home delivery 
                 services. We are fulfilling their demands by providing them hot, fresh, 
-                and delicious coffee exactly at their residence.
+                and delicious
               </p>
               <button className="btn4" onClick={handleCall}>Call now</button>
             </div>

@@ -79,7 +79,7 @@ const Home = () => {
         <div className="container">
           <div className="row mt-5">
             <div className="col-lg-5 m-auto text-center">
-              <h1>What's our Popular</h1>
+              <h1>What's Popular</h1>
               <p style={{ color: 'red' }}>Delicious coffee made with care and passion</p>
             </div>
           </div>
